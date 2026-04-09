@@ -1,7 +1,14 @@
 // Login API
-import express from 'express'
-import { adminLogin, approveCommentByID, deleteCommentById, getAllBlogsAdmin, getAllComments, getDashboard } from '../controllers/adminController.js';
-import auth from '../middleware/auth.js';
+import express from "express";
+import {
+  adminLogin,
+  approveCommentByID,
+  deleteCommentById,
+  getAllBlogsAdmin,
+  getAllComments,
+  getDashboard,
+} from "../controllers/adminController.js";
+import auth from "../middleware/auth.js";
 
 const adminRouter = express.Router();
 
