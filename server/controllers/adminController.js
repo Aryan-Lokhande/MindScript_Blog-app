@@ -1,3 +1,4 @@
+// controller for admin related operations like login, fetching all blogs, fetching all comments, dashboard data, deleting comment, approving comment etc.
 import jwt from 'jsonwebtoken'
 import Blog from '../models/Blog.js';
 import Comment from '../models/comment.js';

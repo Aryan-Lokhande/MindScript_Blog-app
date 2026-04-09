@@ -1,3 +1,4 @@
+// controller for blog related operations like add blog, get all blogs, get blog by id, delete blog by id, toggle publish status, add comment, get comments of a blog and generate content through gemini
 import fs from 'fs'
 import imagekit from '../configs/imageKit.js';
 import Blog from '../models/Blog.js';
